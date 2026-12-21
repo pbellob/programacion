@@ -1,0 +1,339 @@
+{
+  "config": {
+    "fechaInicio": "2026-12-21",
+    "zonaHoraria": "America/Bogota",
+    "totalDias": 84,
+    "segundosCambioLado": 5,
+    "cuentaRegresivaS": 3,
+    "semana": {
+      "lunes": "A",
+      "martes": "patin:giros",
+      "miercoles": "B",
+      "jueves": "patin:saltos",
+      "viernes": "C",
+      "sabado": "patin:programa",
+      "domingo": "descanso"
+    }
+  },
+  "fases": [
+    {
+      "numero": 1,
+      "nombre": "Readaptación",
+      "semanaSugerida": 1,
+      "criterios": [
+        "5 s en una pierna por pie",
+        "Filos limpios adelante por los dos pies",
+        "Burbujas atrás fluidas"
+      ]
+    },
+    {
+      "numero": 2,
+      "nombre": "Técnica",
+      "semanaSugerida": 4,
+      "criterios": [
+        "Pirueta vertical de 4-6 vueltas",
+        "Vueltas de tres por los dos pies",
+        "Vals con salida limpia"
+      ]
+    },
+    {
+      "numero": 3,
+      "nombre": "Elementos y programa",
+      "semanaSugerida": 8,
+      "criterios": [
+        "Programa completo sin parar"
+      ]
+    }
+  ],
+  "ejercicios": {
+    "W01": {"nombre": "Círculos de tobillo", "instruccion": "Apoya la punta del pie y dibuja círculos lentos con el tobillo.", "video": {"id": "57Bi-hc4xt0", "inicio": 0}},
+    "W02": {"nombre": "Círculos de cadera", "instruccion": "Manos en la cintura; haz círculos amplios en ambos sentidos.", "video": {"id": "57Bi-hc4xt0", "inicio": 0}},
+    "W03": {"nombre": "Rotaciones de tronco", "instruccion": "Mantén los pies fijos y gira el tronco a ambos lados con los brazos sueltos.", "video": {"id": "57Bi-hc4xt0", "inicio": 0}},
+    "W04": {"nombre": "Balanceo de pierna adelante y atrás", "instruccion": "Apóyate en una pared y balancea la pierna sin arquear la espalda.", "video": {"id": "57Bi-hc4xt0", "inicio": 0}},
+    "W05": {"nombre": "Balanceo de pierna de lado a lado", "instruccion": "De frente a una pared, balancea la pierna cruzándola por delante.", "video": {"id": "57Bi-hc4xt0", "inicio": 0}},
+    "W06": {"nombre": "Marcha con rodillas arriba", "instruccion": "Marcha en el sitio y eleva las rodillas hasta la altura de la cadera.", "video": {"id": "57Bi-hc4xt0", "inicio": 0}},
+    "W07": {"nombre": "Saltitos suaves en el sitio", "instruccion": "Haz saltos pequeños sobre las puntas, con las rodillas blandas.", "video": {"id": "57Bi-hc4xt0", "inicio": 0}},
+    "A01": {"nombre": "Plancha frontal", "instruccion": "Apoya los antebrazos bajo los hombros; mantén el cuerpo recto y el abdomen activo.", "alternativa": "Apoya las rodillas.", "video": {"id": "2wRv2J3sufM", "inicio": 0}},
+    "A02": {"nombre": "Plancha lateral", "instruccion": "Pon el codo bajo el hombro, eleva la cadera y mantén el cuerpo en línea.", "alternativa": "Apoya la rodilla de abajo.", "video": {"id": "NSKMSEb3za8", "inicio": 0}},
+    "A03": {"nombre": "Dead bug", "instruccion": "Boca arriba, baja el brazo y la pierna contrarios sin despegar la zona lumbar.", "alternativa": "Mueve solo las piernas.", "video": {"id": "HN3wyEcYC2g", "inicio": 0}},
+    "A04": {"nombre": "Pallof press con banda", "instruccion": "De lado a la banda, empuja las manos al frente sin dejar que el tronco gire.", "alternativa": "A04b · plancha alta con toque de hombro.", "video": {"id": "c-byXbLkWzY", "inicio": 0}},
+    "A04b": {"nombre": "Plancha alta con toque de hombro", "instruccion": "En plancha alta, toca el hombro contrario sin balancear la cadera.", "video": {"id": "N-Jld43R5bw", "inicio": 0}},
+    "A05": {"nombre": "Sentadilla a una pierna", "instruccion": "Baja con control y mantén la rodilla alineada con el pie.", "alternativa": "Siéntate y ponte de pie desde una silla con una pierna.", "video": {"id": "OAxwZ6r_n0Y", "inicio": 0}},
+    "A06": {"nombre": "Puente de glúteo a una pierna", "instruccion": "Boca arriba, sube la cadera con una pierna sin inclinar la pelvis.", "alternativa": "Haz el puente con las dos piernas.", "video": {"id": "uAOayBETTSo", "inicio": 0}},
+    "A07": {"nombre": "Elevación de talones a una pierna", "instruccion": "Apóyate en una pared; sube a puntas despacio y baja en dos segundos.", "alternativa": "Hazlo con las dos piernas.", "video": {"id": "5UiHopYrGM0", "inicio": 0}},
+    "B01": {"nombre": "Cardio suave en casa", "instruccion": "Sigue el video a un ritmo en el que puedas hablar.", "video": {"id": "3oitzTfujXs", "inicio": 0}},
+    "B02": {"nombre": "Posición de pirueta en una pierna", "instruccion": "Equilíbrate sobre una pierna, lleva el pie libre junto a la rodilla y cierra los brazos al frente.", "video": {"id": "Nh3rjNHHEbE", "inicio": 0}},
+    "B03": {"nombre": "Posición de ángel (arabesca)", "instruccion": "Inclina el tronco hacia delante y eleva la pierna libre atrás, buscando una línea larga.", "video": {"id": "YJI4JZfQ0Os", "inicio": 0}},
+    "B04": {"nombre": "Giros en el piso o spinner", "instruccion": "Gira en medias o sobre el spinner; cierra los brazos y fija la mirada al terminar.", "video": {"id": "1nHZbA9St9Y", "inicio": 0}},
+    "B05": {"nombre": "Estiramiento de isquiotibiales", "instruccion": "Boca arriba, usa una toalla en el pie y lleva la pierna estirada hacia arriba.", "video": {"id": "yvHdhOzsL-4", "inicio": 0}},
+    "B06": {"nombre": "Estiramiento de cuádriceps", "instruccion": "De pie, acerca el talón al glúteo manteniendo las rodillas juntas.", "video": {"id": "NZDK4inIzy0", "inicio": 0}},
+    "B07": {"nombre": "Estiramiento de flexor de cadera", "instruccion": "Apoya una rodilla atrás y lleva suavemente la cadera hacia delante.", "video": {"id": "tYbd5aGvHJA", "inicio": 0}},
+    "B08": {"nombre": "Gato-vaca (espalda)", "instruccion": "En cuatro apoyos, alterna entre redondear y arquear suavemente la espalda.", "video": {"id": "NVNoJph0fw0", "inicio": 0}},
+    "B09": {"nombre": "Mariposa (cadera)", "instruccion": "Sentada, junta las plantas de los pies y deja caer las rodillas hacia los lados.", "video": {"id": "NatR1CMhbRU", "inicio": 0}},
+    "C01": {"nombre": "Sentadilla con salto", "instruccion": "Baja a sentadilla, salta y aterriza suave con las rodillas flexionadas.", "alternativa": "Haz sentadillas sin salto.", "video": {"id": "BH9MwzEPJqQ", "inicio": 0}},
+    "C02": {"nombre": "Zancadas alternas", "instruccion": "Da un paso largo al frente, flexiona ambas rodillas y vuelve para cambiar de lado.", "alternativa": "Haz la zancada estática.", "video": {"id": "kgSBts9RSH4", "inicio": 0}},
+    "C03": {"nombre": "Salto de media vuelta con aterrizaje a una pierna", "instruccion": "Salta girando media vuelta y aterriza en una pierna con los brazos abiertos.", "alternativa": "Aterriza con los dos pies.", "video": {"id": "mba3RzXjAkQ", "inicio": 0}},
+    "C04": {"nombre": "Hollow hold", "instruccion": "Boca arriba, eleva brazos y piernas y mantén la zona lumbar pegada al piso.", "alternativa": "Dobla las rodillas.", "video": {"id": "bfD5yo0Kw0k", "inicio": 0}},
+    "C05": {"nombre": "Remo con banda elástica", "instruccion": "Tira de la banda llevando los codos atrás y juntando los omóplatos.", "alternativa": "Haz remo inclinado con una mochila o botellas de agua.", "video": {"id": "RBs3SqAwXOs", "inicio": 0}},
+    "Z01": {"nombre": "Pantorrilla en la pared", "instruccion": "Apoya las manos en la pared; lleva una pierna atrás estirada con el talón en el piso.", "video": {"id": "Pb2bzjLjJ4E", "inicio": 0}},
+    "P01": {"nombre": "Burbujas adelante", "instruccion": "Con los patines paralelos, abre y cierra las piernas dibujando limones suaves.", "video": {"id": "jD_rRhih6QQ", "inicio": 0}},
+    "P01b": {"nombre": "Burbujas atrás", "instruccion": "Deslízate hacia atrás abriendo y cerrando las piernas con control.", "video": {"id": "c7MLviMbw6A", "inicio": 236}},
+    "P02": {"nombre": "Frenadas", "instruccion": "Practica las frenadas en T, de taco y de cuña a velocidad baja.", "video": {"id": "_orZswus8b0", "inicio": 0}},
+    "P03": {"nombre": "Filos en curva", "instruccion": "Traza curvas amplias y limpias sobre los filos interiores y exteriores.", "video": {"id": "n98tLk0h0jc", "inicio": 0}},
+    "P04": {"nombre": "Patinar atrás y cambio adelante-atrás", "instruccion": "Deslízate hacia atrás con rodillas flexionadas y practica el cambio de dirección en dos pies.", "video": {"id": "sTQ5aE5i53s", "inicio": 0}},
+    "P05": {"nombre": "Cruces adelante", "instruccion": "Cruza el pie de afuera sobre el de adentro manteniendo el cuerpo erguido y la mirada al frente.", "video": {"id": "BtY2Dddk4aw", "inicio": 0}},
+    "P06": {"nombre": "Cruces atrás", "instruccion": "Practica cruces hacia atrás con pasos pequeños y controlados.", "video": {"id": "KeFP2vjtyQQ", "inicio": 0}},
+    "P07": {"nombre": "Vueltas de tres", "instruccion": "Traza una curva y cambia de adelante a atrás sobre un solo patín, manteniendo el eje.", "video": {"id": "t6dAsuiSlzs", "inicio": 0}},
+    "P08": {"nombre": "Mohawk", "instruccion": "Cambia de dirección pasando de un pie al otro con las ruedas en el piso.", "video": {"id": "YuvmBHA3tQg", "inicio": 0}},
+    "P09": {"nombre": "Giro en dos pies", "instruccion": "Con los pies juntos y el peso centrado, haz un giro controlado en el sitio.", "video": {"id": "EnNWpfA5qzA", "inicio": 0}},
+    "P10": {"nombre": "Pirueta vertical", "instruccion": "Entra al giro con control, cierra los brazos y mantén el cuerpo alineado.", "video": {"id": "K8FvewNj77A", "inicio": 0}},
+    "P11": {"nombre": "Giro sentado", "instruccion": "Flexiona la pierna de apoyo durante el giro y mantén el pecho elevado.", "video": {"id": "NpKjyiZxrZw", "inicio": 224}},
+    "P12": {"nombre": "Giro ángel", "instruccion": "Inclina el tronco hacia delante y extiende la pierna libre atrás durante el giro.", "video": {"id": "NpKjyiZxrZw", "inicio": 583}},
+    "P13": {"nombre": "Trompo atrás", "instruccion": "Practica la entrada hacia atrás de forma progresiva y con espacio libre.", "video": {"id": "yWSssgz8GF0", "inicio": 0}},
+    "P14": {"nombre": "Salto de vals", "instruccion": "Practica la entrada, el salto hacia delante y una salida estable.", "video": {"id": "TkGQfSwNAO0", "inicio": 0}},
+    "P14b": {"nombre": "Vuelta de vals", "instruccion": "Ensaya primero la vuelta de vals en el sitio antes de añadir el salto.", "video": {"id": "QouXmB2nOCg", "inicio": 0}},
+    "P15": {"nombre": "Toe loop", "instruccion": "Practica una entrada controlada y el picado antes de completar el salto.", "video": {"id": "MiJVGFhTP4E", "inicio": 0}},
+    "P16": {"nombre": "Salchow", "instruccion": "Trabaja la entrada en curva y la salida con aterrizaje estable.", "video": {"id": "tcJRp8AJ24U", "inicio": 0}},
+    "P17": {"nombre": "Loop", "instruccion": "Practica el despegue y aterrizaje sobre el mismo pie con control.", "video": {"id": "fca5KA4Y9cg", "inicio": 0}},
+    "P18": {"nombre": "Flip", "instruccion": "Trabaja la entrada y el picado progresivamente, priorizando un aterrizaje seguro.", "video": {"id": "e8ySUhTSQEs", "inicio": 0}},
+    "P19": {"nombre": "Saltos en dos pies y bunny hop", "instruccion": "Haz saltos pequeños sobre dos pies, aterrizando con las rodillas suaves.", "video": {"id": "QSMGlDioweM", "inicio": 0}}
+  },
+  "sesionesCasa": {
+    "A": {
+      "nombre": "Fuerza: core y piernas",
+      "duracionObjetivoMin": 40,
+      "partes": [
+        {
+          "nombre": "Calentamiento",
+          "rondas": 1,
+          "descansoEntreEjerciciosS": 0,
+          "descansoEntreRondasS": 0,
+          "ejercicios": [
+            {"codigo": "W01", "tipo": "tiempo", "segundos": 30, "porLado": true},
+            {"codigo": "W02", "tipo": "tiempo", "segundos": 30},
+            {"codigo": "W03", "tipo": "tiempo", "segundos": 30},
+            {"codigo": "W04", "tipo": "tiempo", "segundos": 30, "porLado": true},
+            {"codigo": "W05", "tipo": "tiempo", "segundos": 30, "porLado": true},
+            {"codigo": "W06", "tipo": "tiempo", "segundos": 45},
+            {"codigo": "W07", "tipo": "tiempo", "segundos": 30}
+          ]
+        },
+        {
+          "nombre": "Circuito",
+          "rondas": 3,
+          "descansoEntreEjerciciosS": 20,
+          "descansoEntreRondasS": 90,
+          "ejercicios": [
+            {"codigo": "A01", "tipo": "tiempo", "segundos": 40},
+            {"codigo": "A02", "tipo": "tiempo", "segundos": 30, "porLado": true},
+            {"codigo": "A03", "tipo": "reps", "reps": 10, "porLado": true},
+            {"codigo": "A04", "tipo": "reps", "reps": 10, "porLado": true},
+            {"codigo": "A05", "tipo": "reps", "reps": 6, "porLado": true},
+            {"codigo": "A06", "tipo": "reps", "reps": 12, "porLado": true},
+            {"codigo": "A07", "tipo": "reps", "reps": 15, "porLado": true}
+          ]
+        },
+        {
+          "nombre": "Vuelta a la calma",
+          "rondas": 1,
+          "descansoEntreEjerciciosS": 0,
+          "descansoEntreRondasS": 0,
+          "ejercicios": [
+            {"codigo": "B05", "tipo": "tiempo", "segundos": 30, "porLado": true},
+            {"codigo": "B06", "tipo": "tiempo", "segundos": 30, "porLado": true},
+            {"codigo": "B07", "tipo": "tiempo", "segundos": 30, "porLado": true},
+            {"codigo": "Z01", "tipo": "tiempo", "segundos": 30, "porLado": true}
+          ]
+        }
+      ]
+    },
+    "B": {
+      "nombre": "Equilibrio, flexibilidad y cardio",
+      "duracionObjetivoMin": 40,
+      "partes": [
+        {"nombre": "Calentamiento", "usar": "A.Calentamiento"},
+        {
+          "nombre": "Cardio",
+          "rondas": 1,
+          "descansoEntreEjerciciosS": 0,
+          "descansoEntreRondasS": 0,
+          "ejercicios": [{"codigo": "B01", "tipo": "tiempo", "segundos": 900}]
+        },
+        {
+          "nombre": "Equilibrio",
+          "rondas": 3,
+          "descansoEntreEjerciciosS": 15,
+          "descansoEntreRondasS": 30,
+          "ejercicios": [
+            {"codigo": "B02", "tipo": "tiempo", "segundos": 30, "porLado": true},
+            {"codigo": "B03", "tipo": "tiempo", "segundos": 20, "porLado": true}
+          ]
+        },
+        {
+          "nombre": "Giros",
+          "rondas": 1,
+          "descansoEntreEjerciciosS": 0,
+          "descansoEntreRondasS": 0,
+          "ejercicios": [{"codigo": "B04", "tipo": "reps", "reps": 5, "porLado": true}]
+        },
+        {
+          "nombre": "Flexibilidad",
+          "rondas": 1,
+          "descansoEntreEjerciciosS": 0,
+          "descansoEntreRondasS": 0,
+          "ejercicios": [
+            {"codigo": "B05", "tipo": "tiempo", "segundos": 30, "porLado": true},
+            {"codigo": "B06", "tipo": "tiempo", "segundos": 30, "porLado": true},
+            {"codigo": "B07", "tipo": "tiempo", "segundos": 30, "porLado": true},
+            {"codigo": "B08", "tipo": "tiempo", "segundos": 45},
+            {"codigo": "B09", "tipo": "tiempo", "segundos": 45}
+          ]
+        }
+      ]
+    },
+    "C": {
+      "nombre": "Fuerza y saltos",
+      "duracionObjetivoMin": 40,
+      "partes": [
+        {"nombre": "Calentamiento", "usar": "A.Calentamiento"},
+        {
+          "nombre": "Circuito",
+          "rondas": 3,
+          "descansoEntreEjerciciosS": 30,
+          "descansoEntreRondasS": 90,
+          "ejercicios": [
+            {"codigo": "C01", "tipo": "reps", "reps": 8},
+            {"codigo": "C02", "tipo": "reps", "reps": 10, "porLado": true},
+            {"codigo": "C03", "tipo": "reps", "reps": 5, "porLado": true},
+            {"codigo": "C04", "tipo": "tiempo", "segundos": 25},
+            {"codigo": "C05", "tipo": "reps", "reps": 12}
+          ]
+        },
+        {"nombre": "Vuelta a la calma", "usar": "A.Vuelta a la calma"}
+      ]
+    }
+  },
+  "clasePatin": {
+    "duracionObjetivoMin": 120,
+    "bloques": [
+      {"numero": 1, "nombre": "Calentamiento sin patines", "minutos": 10, "contenido": "A.Calentamiento"},
+      {
+        "numero": 2,
+        "nombre": "Calentamiento en patines",
+        "minutos": 15,
+        "items": [
+          {"codigo": null, "texto": "Vueltas suaves adelante y atrás", "cantidad": "5 min"},
+          {"codigo": "P01", "texto": "Burbujas", "cantidad": "5 min"},
+          {"codigo": "P05", "texto": "Cruces lentos", "cantidad": "5 min"}
+        ]
+      },
+      {"numero": 3, "nombre": "Básicos y filos", "minutosPorFase": {"1": 25, "2": 25, "3": 20}, "contenido": "porFase"},
+      {"numero": 4, "nombre": "Elementos", "minutosPorFase": {"1": 35, "2": 35, "3": 40}, "contenido": "porFaseYEnfasis"},
+      {"numero": 5, "nombre": "Pasos y coreografía", "minutosPorFase": {"1": 25, "2": 25, "3": 30}, "contenido": "porFase"},
+      {
+        "numero": 6,
+        "nombre": "Vuelta a la calma",
+        "minutos": 10,
+        "items": [
+          {"codigo": null, "texto": "Patinar suave", "cantidad": "3 min"},
+          {"codigo": "B05", "texto": "Isquiotibiales", "cantidad": "30 s por lado"},
+          {"codigo": "B06", "texto": "Cuádriceps", "cantidad": "30 s por lado"},
+          {"codigo": "B07", "texto": "Flexor de cadera", "cantidad": "30 s por lado"}
+        ]
+      }
+    ],
+    "fases": {
+      "1": {
+        "bloque3": [
+          {"codigo": "P01", "texto": "Burbujas adelante", "cantidad": "4 vueltas"},
+          {"codigo": "P01b", "texto": "Burbujas atrás", "cantidad": "4 vueltas"},
+          {"codigo": null, "texto": "Impulsos deslizando 3-4 s en cada pie", "cantidad": "4 vueltas"},
+          {"codigo": null, "texto": "Deslizamiento en una pierna en recta", "cantidad": "5 por pie"},
+          {"codigo": "P02", "texto": "Frenadas: en T, de taco y de cuña", "cantidad": "5 de cada una"},
+          {"codigo": "P03", "texto": "Filos exteriores e interiores adelante en curva", "cantidad": "4 por pie y filo"},
+          {"codigo": "P04", "texto": "Atrás en dos pies levantando un pie a ratos", "cantidad": "4 vueltas"}
+        ],
+        "bloque4": {
+          "giros": [
+            {"codigo": "P09", "texto": "Giro en dos pies en el sitio", "cantidad": "8-10 intentos de 3-5 vueltas"},
+            {"codigo": "B02", "texto": "Posición de pirueta sin girar", "cantidad": "4 × 20 s por lado"}
+          ],
+          "saltos": [
+            {"codigo": "P19", "texto": "Saltos en dos pies avanzando", "cantidad": "3 pasadas"},
+            {"codigo": "P19", "texto": "Saltos de media vuelta en dos pies", "cantidad": "10 por sentido"}
+          ],
+          "programa": [
+            {"codigo": null, "texto": "Arabesca en recta y águila suave en deslizamiento", "cantidad": "6 pasadas"}
+          ]
+        },
+        "bloque5": [
+          {"codigo": "P05", "texto": "Cruces adelante lentos en círculo", "cantidad": "2 min por sentido"},
+          {"codigo": "P04", "texto": "Cambio de adelante a atrás en dos pies", "cantidad": "5 por sentido"},
+          {"codigo": null, "texto": "Secuencia corta con música", "cantidad": "3 veces"}
+        ]
+      },
+      "2": {
+        "bloque3": [
+          {"codigo": "P05", "texto": "Cruces adelante en círculo, con velocidad", "cantidad": "4 vueltas por sentido"},
+          {"codigo": "P06", "texto": "Cruces atrás en círculo", "cantidad": "4 vueltas por sentido"},
+          {"codigo": "P03", "texto": "Serpentina: cambio de filo adelante y atrás", "cantidad": "3 pasadas de cada una"},
+          {"codigo": "P07", "texto": "Vueltas de tres adelante, exterior e interior", "cantidad": "5 por pie y filo"},
+          {"codigo": "P08", "texto": "Mohawks", "cantidad": "5 por lado"}
+        ],
+        "bloque4": {
+          "giros": [
+            {"codigo": "P06", "texto": "Entrada de pirueta: cruces atrás + filo", "cantidad": "5"},
+            {"codigo": "P10", "texto": "Pirueta vertical: 2-3 vueltas, luego 4-6", "cantidad": "10-12 intentos"},
+            {"codigo": null, "texto": "Salida en filo atrás con brazos abiertos", "cantidad": "3 s en cada intento"}
+          ],
+          "saltos": [
+            {"codigo": "P14b", "texto": "Vuelta de vals en el sitio", "cantidad": "5"},
+            {"codigo": "P14", "texto": "Salto de vals", "cantidad": "8-10"},
+            {"codigo": "P15", "texto": "Toe loop", "cantidad": "6-8"},
+            {"codigo": "P16", "texto": "Salchow", "cantidad": "6-8"},
+            {"codigo": null, "texto": "Vals + toe loop (solo si ambos salen solos)", "cantidad": "4-5"}
+          ],
+          "programa": [
+            {"codigo": "P07", "texto": "Diagonal de vueltas de tres y mohawks con música", "cantidad": "6 pasadas"}
+          ]
+        },
+        "bloque5": [
+          {"codigo": null, "texto": "Diagonal: vuelta de tres, mohawk, cruces, cambio de filo", "cantidad": "4 pasadas"},
+          {"codigo": null, "texto": "Círculo con cruces terminando en entrada de pirueta", "cantidad": "4 pasadas"},
+          {"codigo": null, "texto": "Fragmento de programa con música", "cantidad": "30-60 s, 2 veces"}
+        ]
+      },
+      "3": {
+        "bloque3": [
+          {"codigo": "P05", "texto": "Cruces adelante y atrás con velocidad", "cantidad": "3 vueltas por sentido"},
+          {"codigo": "P07", "texto": "Vueltas de tres y brackets", "cantidad": "4 por pie"},
+          {"codigo": "B03", "texto": "Posición de ángel en filo: recta, luego curva", "cantidad": "3 por pie"}
+        ],
+        "bloque4": {
+          "giros": [
+            {"codigo": "P10", "texto": "Pirueta vertical de calentamiento", "cantidad": "3"},
+            {"codigo": "P11", "texto": "Giro sentado: media altura, luego completo", "cantidad": "8-10"},
+            {"codigo": "P12", "texto": "Giro ángel: 3 vueltas centradas", "cantidad": "8-10"},
+            {"codigo": "P13", "texto": "Trompo atrás", "cantidad": "6-8"},
+            {"codigo": null, "texto": "Combinación: vertical → sentado o vertical → ángel", "cantidad": "4-5"}
+          ],
+          "saltos": [
+            {"codigo": "P14", "texto": "Repaso: vals, toe loop y salchow", "cantidad": "5 de cada uno"},
+            {"codigo": "P17", "texto": "Loop", "cantidad": "6-8"},
+            {"codigo": "P18", "texto": "Flip", "cantidad": "6-8"},
+            {"codigo": null, "texto": "Una combinación de 2 saltos", "cantidad": "4-5"}
+          ],
+          "programa": [
+            {"codigo": null, "texto": "Programa completo y partes que fallaron", "cantidad": "Todo el bloque"}
+          ]
+        },
+        "bloque5": [
+          {"codigo": null, "texto": "Secuencia de pasos completa", "cantidad": "3 pasadas"},
+          {"codigo": null, "texto": "Programa por mitades con música", "cantidad": "Cada mitad 2 veces"},
+          {"codigo": null, "texto": "Programa completo sin parar; anotar dónde te cansas", "cantidad": "1 vez"}
+        ]
+      }
+    },
+    "avisoSaltosFase3": "Tope sugerido: 30-40 saltos por clase."
+  }
+}
