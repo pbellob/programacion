@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Ritmo · entrenamiento de patinaje",
+  "short_name": "Ritmo",
+  "description": "Tu plan personal de 12 semanas para volver al patinaje artístico sobre ruedas.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8f6f2",
+  "theme_color": "#201a38",
+  "lang": "es-CO",
+  "icons": [
+    {"src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"},
+    {"src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
